@@ -5,7 +5,7 @@
 - Model self-describing
   - Link to Data
   - Link to Metadata
-  - OMX format, pytorch format, etc
+  - OMX format, pytorch format, etc [ryan -- big fan of h5]
   - Data - list of models it has been used to train
   - Model - list of data sets it has been used on
   - Shared catalog can be not just an AI model catalog, but a "digital asset" catalog
