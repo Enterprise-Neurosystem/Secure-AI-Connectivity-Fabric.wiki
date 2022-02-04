@@ -6,7 +6,7 @@ Meets alternate Tuesdays at 1pm Pacific Time
 
 **Monthly Status**:
 
-- [Monthly Status: January 2022](monthly-status-20220203-en-mid.txt.md)
+- [Monthly Status: January 2022](monthly-status-20220203-en-mid.txt)
 
 **Meeting Minutes**:
 
