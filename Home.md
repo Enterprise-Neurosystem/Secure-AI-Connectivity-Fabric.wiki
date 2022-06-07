@@ -8,7 +8,7 @@ Meets alternate Tuesdays at 1pm Pacific Time
 - [Working Group Guidelines](wg-guidelines.txt)
 
 **Current White Paper**:
-- [White paper from June 2022](whitepaper-202206/aei-tech-ovw-upd-2nd)
+- [White paper from June 2022](whitepaper-202206)
   - Still open for inputs and updates
 
 **Monthly Status**:
@@ -26,20 +26,37 @@ If interested, please contact Sanjay Aiyagari <[sanjay@redhat.com]()>
 
 _Working group members_:
 
------------------  ------------------
-Sanjay Aiyagari    Red Hat
-Dinesh Verma	   IBM Research
-Ryan Coffee	   SLAC
-Erik Erlandson	   Red Hat
-John Archer	   Red Hat
-John Overton	   Kove
-Pierre Mathys	   Red Hat
-Omar Quijano	   SLAC
-Eddie Blanton	   Penguin Computing
-Ben Cushing	   Red Hat
-Ganesh Harinath    Fiducia AI
-Lisa Caywood	   Red Hat
-Marius Bogoevici   Red Hat
-Narendra Narang	   Red Hat
-Serge Ouedraogo	   Penguin Computing
------------------  -------------------
++------------------+--------------------+
+|Member		   | Company		|
++------------------+--------------------+
+|Sanjay Aiyagari   | Red Hat		|
++------------------+--------------------+
+|Dinesh Verma	   | IBM Research	|
++------------------+--------------------+
+|Ryan Coffee	   | SLAC		|
++------------------+--------------------+
+|Erik Erlandson	   | Red Hat		|
++------------------+--------------------+
+|John Archer	   | Red Hat		|
++------------------+--------------------+
+|John Overton	   | Kove		|
++------------------+--------------------+
+|Pierre Mathys	   | Red Hat		|
++------------------+--------------------+
+|Omar Quijano	   | SLAC		|
++------------------+--------------------+
+|Eddie Blanton	   | Penguin Computing	|
++------------------+--------------------+
+|Ben Cushing	   | Red Hat		|
++------------------+--------------------+
+|Ganesh Harinath   | Fiducia AI		|
++------------------+--------------------+
+|Lisa Caywood	   | Red Hat		|
++------------------+--------------------+
+|Marius Bogoevici  | Red Hat		|
++------------------+--------------------+
+|Narendra Narang   | Red Hat		|
++------------------+--------------------+
+|Serge Ouedraogo   | Penguin Computing	|
++------------------+--------------------+
+

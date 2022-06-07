@@ -18,7 +18,7 @@ human history -- the total digital universe size of 44 Zettabytes crossed the to
 
 ### Transforming data into information
 
-![Data-driven architecture](data-driven.png)
+![Data-driven architecture](whitepaper-202206/data-driven.png)
 The idea is to learn insights by deriving patterns from data.  The better the data, the better the insights -- therefore, if one can 
 use the volumes of data gathered from decades or centuries in business, it provides a competitive advantage.  But this data exists 
 beyond the cloud -- in countless repositories in on-premise storage and even in mainframes.
@@ -55,12 +55,12 @@ To a large extent, data becomes locked away in the systems where it is collected
 to unlock this data.  AI projects, because they are so data-dependent, are really not that different.  If any AI model has equal 
 access to any data in the enterprise, then one can truly say that the enterprise is maximizing its value from its data.
 
-![Collaboratively Create AI Models](collaborative-creation.png) Early approaches to solving this problem were done with "data lake" 
-architectures, but these exhibit several problems -- they are expensive, due to their duplicate storage requirements (if certain 
-types of middleware are used to enter/exit the data lake, then storage duplication occurs yet again, for a 4x requirement).  They 
-also have regulatory and security issues, because data that used to be compartmentalized is now in one place, meaning that any 
-future breach would have a high risk.  Finally, they are not real-time, as the lake is filled before it is used, so the fill period 
-adds latency.
+![Collaboratively Create AI Models](whitepaper-202206/collaborative-creation.png) Early approaches to solving this problem were done 
+with "data lake" architectures, but these exhibit several problems -- they are expensive, due to their duplicate storage 
+requirements (if certain types of middleware are used to enter/exit the data lake, then storage duplication occurs yet again, for a 
+4x requirement).  They also have regulatory and security issues, because data that used to be compartmentalized is now in one place, 
+meaning that any future breach would have a high risk.  Finally, they are not real-time, as the lake is filled before it is used, so 
+the fill period adds latency.
 
 A more modern approach is to provide a service layer interconnect to the source of the data, so the consumer can access it as 
 needed.  This is the initial use case of how we use the [skupper.io](https://skupper.io) project, which we will cover in more 
@@ -92,9 +92,9 @@ decades ago, and is still true today:
 
 [spolsky]: https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/
 
-![Islands of Data](grey-brown-green.png) A better way to resolve this is to use the service-layer interconnect mechanism to bring 
-together these silos, so that valuable legacy data built up over decades in business can be used in place, to train AI models in the 
-cloud, with no code changes or porting.
+![Islands of Data](whitepaper-202206/grey-brown-green.png) A better way to resolve this is to use the service-layer interconnect 
+mechanism to bring together these silos, so that valuable legacy data built up over decades in business can be used in place, to 
+train AI models in the cloud, with no code changes or porting.
 
 ### Homogeneous vs Heterogeneous
 
@@ -122,7 +122,8 @@ identified Kubernetes services will flow out only from the defined IP addresses 
 happen with general Kubernetes environments.  The internal framing protocol is based on ISO 19464, so with appropriate management 
 software, can be examined with network tools in a fully open manner.  Finally, since routing is done only by service names, it is 
 not necessary to be concerned with uniqueness of IP addresses in each environment before providing connectivity.  Service-based 
-routing also allows for traversing one or multiple DMZs should that be necessary. ![Moving from VPN to Zero-Trust](zero-trust.png)
+routing also allows for traversing one or multiple DMZs should that be necessary. 
+![Moving from VPN to Zero-Trust](whitepaper-202206/zero-trust.png)
 
 ### Use Cases and Applicability 
 
@@ -151,6 +152,6 @@ Some use cases that apply to this technology include:
 AI permeates the enterprise -- it is not simply a matter of creating an "AI team" and having them do some work.  Red Hat Application 
 Interconnect serves as the critical fully open Zero-Trust piece of your AI Fabric strategy to ensure trusted access to your 
 proprietary data from public resources.
-![Machine Learning](machine-learning.png)
+![Machine Learning](whitepaper-202206/machine-learning.png)
 <!-- vim: ft=markdown tw=132 fo=wa2tcqln
 !-->
