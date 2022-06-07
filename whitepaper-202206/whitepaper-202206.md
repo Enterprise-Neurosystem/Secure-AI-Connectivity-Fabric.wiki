@@ -110,10 +110,10 @@ Microsoft 365, Google Apps, Salesforce, and Slack. These provide safe environmen
 the need for complex networking reconfiguration.  Given that is the case, why can’t enterprise applications also follow the same 
 path?
 
-Red Hat Application Interconnect, based on the [skupper.io](https://skupper.io) project, provides Zero Trust Network Access (ZTNA) 
-“security-by-design” (instead of “security-by-orchestration”) to give your AI systems access to your critical proprietary data. Only 
-the service access point of the application is exposed, not the whole network where it is running.  The result is 
-*compartmentalization* -- the concept that a vulnerability in one application will not reveal all the other applications.
+The [skupper.io](https://skupper.io) project provides a foundation for a Zero Trust Network Access (ZTNA) “security-by-design” 
+(instead of “security-by-orchestration”) to give AI systems access to critical proprietary data. Only the service access point of 
+the application is exposed, not the whole network where it is running.  The result is *compartmentalization* -- the concept that a 
+vulnerability in one application will not reveal all the other applications.
 
 From a security perspective, everything is secured by mutual TLS, with keys that can be time- or usage-bound.  In this way, one can 
 provide access across different administrative domains without fully "opening up" access.  Further, all traffic sourced from the 
@@ -148,8 +148,8 @@ Some use cases that apply to this technology include:
 
 ### The Road to Competitive Advantage with an AI Fabric
 
-AI permeates the enterprise -- it is not simply a matter of creating an "AI team" and having them do some work.  Red Hat Application 
-Interconnect serves as the critical fully open Zero-Trust piece of your AI Fabric strategy to ensure trusted access to your 
+AI permeates the enterprise -- it is not simply a matter of creating an "AI team" and having them do some work.  The skupper.io 
+project can serve as a critical foundation for a fully open Zero-Trust AI Fabric strategy to ensure trusted access to your 
 proprietary data from public resources.
 ![Machine Learning](whitepaper-202206/machine-learning.png)
 <!-- vim: ft=markdown tw=132 fo=wa2tcqln
