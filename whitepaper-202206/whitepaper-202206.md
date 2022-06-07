@@ -9,11 +9,13 @@ lies in an algorithm, but in the quantity and quality of data to which one has a
 businesses are opened and closed based on their ability to collect quality data.  
 
 In 2020, human society passed an incredible milestone -- it amassed more total data in the digital universe than all words spoken in 
-human history -- the total digital universe size of 44 Zettabytes crossed the total spoken universe size of 42 Zettabytes.
-[^1] [^2] [^3]
+human history -- the total digital universe size of 44 Zettabytes crossed the total spoken universe size of 42 
+Zettabytes.[^1][^2][^3]
 
 [^1]: All spoken words in human history = 42 Zettabytes.  [http://itre.cis.upenn.edu/~myl/languagelog/archives/000087.html](http://itre.cis.upenn.edu/~myl/languagelog/archives/000087.html)
+
 [^2]: Data generated daily = 463 Exabytes.  [https://www.visualcapitalist.com/how-much-data-is-generated-each-day/](https://www.visualcapitalist.com/how-much-data-is-generated-each-day/)
+
 [^3]: Total digital universe growth.  [https://www.weforum.org/agenda/2019/04/how-much-data-is-generated-each-day-cf4bddf29f/](https://www.weforum.org/agenda/2019/04/how-much-data-is-generated-each-day-cf4bddf29f/)
 
 ### Transforming data into information

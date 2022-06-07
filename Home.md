@@ -26,37 +26,21 @@ If interested, please contact Sanjay Aiyagari <[sanjay@redhat.com]()>
 
 _Working group members_:
 
-+------------------+--------------------+
 |Member		   | Company		|
-+------------------+--------------------+
+-------------------|--------------------|
 |Sanjay Aiyagari   | Red Hat		|
-+------------------+--------------------+
 |Dinesh Verma	   | IBM Research	|
-+------------------+--------------------+
 |Ryan Coffee	   | SLAC		|
-+------------------+--------------------+
 |Erik Erlandson	   | Red Hat		|
-+------------------+--------------------+
 |John Archer	   | Red Hat		|
-+------------------+--------------------+
 |John Overton	   | Kove		|
-+------------------+--------------------+
 |Pierre Mathys	   | Red Hat		|
-+------------------+--------------------+
 |Omar Quijano	   | SLAC		|
-+------------------+--------------------+
 |Eddie Blanton	   | Penguin Computing	|
-+------------------+--------------------+
 |Ben Cushing	   | Red Hat		|
-+------------------+--------------------+
 |Ganesh Harinath   | Fiducia AI		|
-+------------------+--------------------+
 |Lisa Caywood	   | Red Hat		|
-+------------------+--------------------+
 |Marius Bogoevici  | Red Hat		|
-+------------------+--------------------+
 |Narendra Narang   | Red Hat		|
-+------------------+--------------------+
 |Serge Ouedraogo   | Penguin Computing	|
-+------------------+--------------------+
 
