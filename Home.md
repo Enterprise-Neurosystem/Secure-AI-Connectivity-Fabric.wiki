@@ -7,6 +7,10 @@ Meets alternate Tuesdays at 1pm Pacific Time
 **Guidelines**:
 - [Working Group Guidelines](wg-guidelines.txt)
 
+**Current White Paper**:
+- [White paper from June 2022](whitepaper-202206/aei-tech-ovw-upd-2nd)
+  - Still open for inputs and updates
+
 **Monthly Status**:
 
 - [Monthly Status: January 2022](monthly-status-20220203-en-mid.txt)
@@ -17,3 +21,25 @@ Meets alternate Tuesdays at 1pm Pacific Time
 - [Meeting Notes: Jan 18, 2022](notes-20220118-en-mid.txt)
 - [Meeting Notes: Feb 1, 2022](notes-20220201-en-mid.txt)
 
+----
+If interested, please contact Sanjay Aiyagari <[sanjay@redhat.com]()>
+
+_Working group members_:
+
+-----------------  ------------------
+Sanjay Aiyagari    Red Hat
+Dinesh Verma	   IBM Research
+Ryan Coffee	   SLAC
+Erik Erlandson	   Red Hat
+John Archer	   Red Hat
+John Overton	   Kove
+Pierre Mathys	   Red Hat
+Omar Quijano	   SLAC
+Eddie Blanton	   Penguin Computing
+Ben Cushing	   Red Hat
+Ganesh Harinath    Fiducia AI
+Lisa Caywood	   Red Hat
+Marius Bogoevici   Red Hat
+Narendra Narang	   Red Hat
+Serge Ouedraogo	   Penguin Computing
+-----------------  -------------------
