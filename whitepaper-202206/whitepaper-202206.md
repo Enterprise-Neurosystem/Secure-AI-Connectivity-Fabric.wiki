@@ -9,14 +9,11 @@ lies in an algorithm, but in the quantity and quality of data to which one has a
 businesses are opened and closed based on their ability to collect quality data.  
 
 In 2020, human society passed an incredible milestone -- it amassed more total data in the digital universe than all words spoken in 
-human history -- the total digital universe size of 44 Zettabytes crossed the total spoken universe size of 42 
-Zettabytes.[^1][^2][^3]
+human history -- the total digital universe size of 44 Zettabytes crossed the total spoken universe size of 42 Zettabytes.[1] [2] [3]
 
-[^1]: All spoken words in human history = 42 Zettabytes.  [http://itre.cis.upenn.edu/~myl/languagelog/archives/000087.html](http://itre.cis.upenn.edu/~myl/languagelog/archives/000087.html)
-
-[^2]: Data generated daily = 463 Exabytes.  [https://www.visualcapitalist.com/how-much-data-is-generated-each-day/](https://www.visualcapitalist.com/how-much-data-is-generated-each-day/)
-
-[^3]: Total digital universe growth.  [https://www.weforum.org/agenda/2019/04/how-much-data-is-generated-each-day-cf4bddf29f/](https://www.weforum.org/agenda/2019/04/how-much-data-is-generated-each-day-cf4bddf29f/)
+[1]: http://itre.cis.upenn.edu/~myl/languagelog/archives/000087.html "All spoken words in human history = 42 Zettabytes."
+[2]: https://www.visualcapitalist.com/how-much-data-is-generated-each-day/ "Data generated daily = 463 Exabytes."
+[3]: https://www.weforum.org/agenda/2019/04/how-much-data-is-generated-each-day-cf4bddf29f/ "Total digital universe growth."
 
 ### Transforming data into information
 
@@ -92,7 +89,7 @@ decades ago, and is still true today:
 
 *-- Joel Spolsky, "Things You Should Never Do," April 6, 2000*
 
-[spolsky]: https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/
+[spolsky]: https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/ "Things You Should Never Do"
 
 ![Islands of Data](whitepaper-202206/grey-brown-green.png) A better way to resolve this is to use the service-layer interconnect 
 mechanism to bring together these silos, so that valuable legacy data built up over decades in business can be used in place, to 
